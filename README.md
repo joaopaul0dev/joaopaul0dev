@@ -25,4 +25,3 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=joaopaul0dev&mode=dark&v=2026-11-11" width="100%" alt="Últimas 26 semanas de contribuições, sequência e o ano" />
 </picture>
 
-<sub>Mapa de Projetos · gerado a partir dos meus repositórios públicos · feito com <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joaopaul0dev">GitSkins</a></sub>
