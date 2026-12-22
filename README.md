@@ -3,17 +3,7 @@
   <img src="https://www.gitskins.com/api/section/map-graph?username=joaopaul0dev&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F242526911%3Fu%3D668093b51f0488c3f2af6c8754ddc58754c4bd00%26v%3D4&mode=dark&v=2026-12-22-1" width="100%" alt="A map of João Paulo's projects" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=joaopaul0dev&mode=light&v=2026-12-22-1" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=joaopaul0dev&mode=dark&v=2026-12-22-1" width="100%" alt="Languages on the map" />
-</picture>
 
-<a href="https://github.com/joaopaul0dev">GitHub</a>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=joaopaul0dev&mode=light&v=2026-12-22-1" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=joaopaul0dev&mode=dark&v=2026-12-22-1" width="100%" alt="About João Paulo: brincando com tecnologia" />
-</picture>
 
 ### Up close
 
